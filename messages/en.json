@@ -30,7 +30,7 @@
     "arabic": "العربية"
   },
   "Footer": {
-    "copyright": "© 2025 Next-starter-kit. developed by Omar Eid",
+    "copyright": "© 2025 Next-starter-kit. developed by <link>Omar Eid</link>",
     "description": "Built with Next.js 15, Tailwind CSS 4, and next-intl"
   }
 }

@@ -28,7 +28,7 @@
     "arabic": "العربية"
   },
   "Footer": {
-    "copyright": "© 2025 Next-starter-kit. تم التطوير بواسطة عمر عيد",
+    "copyright": "© 2025 Next-starter-kit. تم التطوير بواسطة <link>عمر عيد</link>",
     "description": "تم البناء باستخدام Next.js 15، Tailwind CSS 4، و next-intl"
   }
 }

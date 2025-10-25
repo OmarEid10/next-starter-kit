@@ -1,3 +1,4 @@
+
 'use client'
 import React from 'react'
 
@@ -5,74 +6,60 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { useTranslations } from 'next-intl';
 
-
 const TestDarkMode = () => {
   const t = useTranslations("testDarkMode")
+  
   return (
-    <main className="min-h-screen bg-background text-foreground">
-
-      {/* Main content */}
-      <div className="max-w-7xl mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Light mode card */}
-          <Card>
-            <CardHeader>
-              <CardTitle>{t("light_mode_title")}</CardTitle>
+    <div className="min-h-[calc(100vh-8rem)] flex items-center justify-center py-8">
+      <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Cards Section */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+          <Card className="border-border/50 shadow-sm hover:shadow-md transition-shadow">
+            <CardHeader className="pb-4">
+              <CardTitle className="text-lg font-semibold">{t("light_mode_title")}</CardTitle>
             </CardHeader>
             <CardContent>
-              <p className="text-muted-foreground mb-4">
+              <p className="text-muted-foreground mb-4 text-sm leading-relaxed">
                 {t("light_mode_description")}
               </p>
-              <Button>{t('light_mode_button')}</Button>
+              <Button size="sm">{t('light_mode_button')}</Button>
             </CardContent>
           </Card>
 
-          {/* Dark mode card */}
-          <Card>
-            <CardHeader>
-              <CardTitle>{t("dark_mode_title")}</CardTitle>
+          <Card className="border-border/50 shadow-sm hover:shadow-md transition-shadow">
+            <CardHeader className="pb-4">
+              <CardTitle className="text-lg font-semibold">{t("dark_mode_title")}</CardTitle>
             </CardHeader>
             <CardContent>
-              <p className="text-muted-foreground mb-4">
+              <p className="text-muted-foreground mb-4 text-sm leading-relaxed">
                 {t("dark_mode_description")}
               </p>
-              <Button variant="outline">{t("dark_mode_button")}</Button>
+              <Button variant="outline" size="sm">{t("dark_mode_button")}</Button>
             </CardContent>
           </Card>
         </div>
 
-        {/* Color showcase */}
-        <div className="mt-12">
-          <h2 className="text-xl font-bold mb-6">{t('color_palette_title')}</h2>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-            <div className="space-y-2">
-              <div className="h-20 bg-primary rounded-lg" />
-              <p className="text-sm font-medium">{t('primary')}</p>
-            </div>
-            <div className="space-y-2">
-              <div className="h-20 bg-secondary rounded-lg" />
-              <p className="text-sm font-medium">{t('secondary')}</p>
-            </div>
-            <div className="space-y-2">
-              <div className="h-20 bg-accent rounded-lg" />
-              <p className="text-sm font-medium">{t('accent')}</p>
-            </div>
-            <div className="space-y-2">
-              <div className="h-20 bg-muted rounded-lg" />
-              <p className="text-sm font-medium">{t('muted')}</p>
-            </div>
-            <div className="space-y-2">
-              <div className="h-20 bg-destructive rounded-lg" />
-              <p className="text-sm font-medium">{t('destructive')}</p>
-            </div>
-            <div className="space-y-2">
-              <div className="h-20 bg-card border border-border rounded-lg" />
-              <p className="text-sm font-medium">{t('card')}</p>
-            </div>
+        {/* Color Palette Section */}
+        <div className="text-center">
+          <h2 className="text-2xl font-bold mb-8 text-foreground">{t('color_palette_title')}</h2>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 max-w-4xl mx-auto">
+            {[
+              { bg: 'bg-primary', label: t('primary') },
+              { bg: 'bg-secondary', label: t('secondary') },
+              { bg: 'bg-accent', label: t('accent') },
+              { bg: 'bg-muted', label: t('muted') },
+              { bg: 'bg-destructive', label: t('destructive') },
+              { bg: 'bg-card border border-border', label: t('card') }
+            ].map((color, index) => (
+              <div key={index} className="space-y-3">
+                <div className={`h-20 ${color.bg} rounded-lg shadow-sm transition-transform hover:scale-105`} />
+                <p className="text-sm font-medium text-foreground/80">{color.label}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>
-    </main>
+    </div>
   )
 }
 
