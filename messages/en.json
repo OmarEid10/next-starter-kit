@@ -1,0 +1,36 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "features": "Features",
+    "contact": "Contact"
+  },
+
+  "testDarkMode": {
+    "light_mode_title": "Light Mode",
+    "light_mode_description": "This card looks great in light mode with proper contrast and readability.",
+    "light_mode_button": "Light Mode Button",
+
+    "dark_mode_title": "Dark Mode",
+    "dark_mode_description": "Switch to dark mode to see how the colors adapt automatically.",
+    "dark_mode_button": "Dark Mode Button",
+
+    "color_palette_title": "Color Palette",
+    "primary": "Primary",
+    "secondary": "Secondary",
+    "accent": "Accent",
+    "muted": "Muted",
+    "destructive": "Destructive",
+    "card": "Card"
+  },
+
+  "LanguageSwitcher": {
+    "label": "Language",
+    "english": "English",
+    "arabic": "العربية"
+  },
+  "Footer": {
+    "copyright": "© 2025 Next-starter-kit. developed by Omar Eid",
+    "description": "Built with Next.js 15, Tailwind CSS 4, and next-intl"
+  }
+}

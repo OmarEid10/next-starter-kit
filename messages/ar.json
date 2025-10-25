@@ -1,0 +1,34 @@
+{
+  "Navigation": {
+    "home": "الرئيسية",
+    "about": "حول",
+    "features": "المميزات",
+    "contact": "اتصل بنا"
+  },
+  "testDarkMode": {
+    "light_mode_title": "الوضع الفاتح",
+    "light_mode_description": "تبدو هذه البطاقة رائعة في الوضع الفاتح مع تباين ووضوح ممتازين.",
+    "light_mode_button": "زر الوضع الفاتح",
+
+    "dark_mode_title": "الوضع الداكن",
+    "dark_mode_description": "بدّل إلى الوضع الداكن لترى كيف تتكيف الألوان تلقائيًا.",
+    "dark_mode_button": "زر الوضع الداكن",
+
+    "color_palette_title": "لوحة الألوان",
+    "primary": "الأساسي",
+    "secondary": "الثانوي",
+    "accent": "التمييز",
+    "muted": "هادئ",
+    "destructive": "تحذيري",
+    "card": "بطاقة"
+  },
+  "LanguageSwitcher": {
+    "label": "اللغة",
+    "english": "English",
+    "arabic": "العربية"
+  },
+  "Footer": {
+    "copyright": "© 2025 Next-starter-kit. تم التطوير بواسطة عمر عيد",
+    "description": "تم البناء باستخدام Next.js 15، Tailwind CSS 4، و next-intl"
+  }
+}
