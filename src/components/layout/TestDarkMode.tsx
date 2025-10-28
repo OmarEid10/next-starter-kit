@@ -1,4 +1,3 @@
-
 'use client'
 import React from 'react'
 
@@ -10,8 +9,18 @@ const TestDarkMode = () => {
   const t = useTranslations("testDarkMode")
   
   return (
-    <div className="min-h-[calc(100vh-8rem)] flex items-center justify-center py-8">
+    <div className="min-h-[calc(100vh-8rem)] flex items-center justify-center py-8 bg-background">
       <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Header Section */}
+        <div className="text-center mb-12">
+          <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent mb-5 pb-2">
+            {t("section_title")}
+          </h1>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+            {t("section_subtitle")}
+          </p>
+        </div>
+
         {/* Cards Section */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
           <Card className="border-border/50 shadow-sm hover:shadow-md transition-shadow">
