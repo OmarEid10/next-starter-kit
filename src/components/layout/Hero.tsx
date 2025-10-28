@@ -2,8 +2,7 @@
 import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
 import { useTranslations } from "next-intl";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "../ui/badge";
 
 export function Hero() {
 
@@ -38,13 +37,9 @@ export function Hero() {
           </h1>
 
           {/* Subheading */}
-          <Card className="mb-10 max-w-2xl mx-auto animate-fade-in-up animation-delay-200 border-0 bg-transparent">
-            <CardContent className="p-0">
-              <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground leading-relaxed text-pretty pt-6">
-                {t('description')}
-              </p>
-            </CardContent>
-          </Card>
+          <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground mb-10 max-w-2xl mx-auto leading-relaxed text-pretty animate-fade-in-up animation-delay-200">
+            {t('description')}
+          </p>
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in-up animation-delay-400">
