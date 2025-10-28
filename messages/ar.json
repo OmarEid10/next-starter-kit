@@ -6,6 +6,8 @@
     "contact": "اتصل بنا"
   },
   "testDarkMode": {
+    "section_title": "عرض السمة",
+    "section_subtitle": "استكشف لوحة الألوان الجميلة وجرب الانتقال السلس بين الوضعين الداكن والفاتح",
     "light_mode_title": "الوضع الفاتح",
     "light_mode_description": "تبدو هذه البطاقة رائعة في الوضع الفاتح مع تباين ووضوح ممتازين.",
     "light_mode_button": "زر الوضع الفاتح",
@@ -27,8 +29,15 @@
     "english": "English",
     "arabic": "العربية"
   },
+
+  "hero": {
+    "badge": "تقديم منصتنا الجديدة",
+    "title": "قالب next باستخدام Tailwind تعدد اللغات (i18n) و الوضع الداكن",
+    "description": "كود جاهز Next.js نظيف وقابل للتوسع يتميز بـ Tailwind CSS، مكونات Shadcn UI، دعم متعدد اللغات، والوضع الداكن المتجاوب.",
+    "getCode": "احصل على الكود"
+  },
   "Footer": {
     "copyright": "© 2025 Next-starter-kit. تم التطوير بواسطة <link>عمر عيد</link>",
-    "description": "تم البناء باستخدام Next.js 15، Tailwind CSS 4، و next-intl"
+    "description": "تم البناء باستخدام Next.js 15، Tailwind CSS 4، next-intl، shadcn"
   }
 }

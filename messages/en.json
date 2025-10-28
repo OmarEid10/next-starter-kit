@@ -7,6 +7,8 @@
   },
 
   "testDarkMode": {
+    "section_title": "Theme Showcase",
+    "section_subtitle": "Explore our beautiful color palette and experience seamless dark/light mode transitions",
     "light_mode_title": "Light Mode",
     "light_mode_description": "This card looks great in light mode with proper contrast and readability.",
     "light_mode_button": "Light Mode Button",
@@ -29,8 +31,15 @@
     "english": "English",
     "arabic": "العربية"
   },
+
+  "hero": {
+    "badge": "Introducing our new platform",
+    "title": "Modern Next.js starter with Tailwind, i18n, and dark mode",
+    "description": "A clean and scalable Next.js starter kit featuring Tailwind CSS, Shadcn UI components, multi-language (i18n) support, and responsive dark mode.",
+    "getCode": "Get the Code"
+  },
   "Footer": {
-    "copyright": "© 2025 Next-starter-kit. developed by <link>Omar Eid</link>",
-    "description": "Built with Next.js 15, Tailwind CSS 4, and next-intl"
+    "copyright": "© 2025 Next-starter-kit. developed by <link>< Omar Eid ></link>",
+    "description": "Built with Next.js 15, Tailwind CSS 4, and next-intl, shadcn"
   }
 }
